@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control ESP32</title>
+
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Control ESP32</h1>
+
+        <!-- WIFI -->
+        <div class="card">
+
+            <h2>Configuración WiFi</h2>
+
+            <label>Modo WiFi</label>
+
+            <select id="wifiMode">
+                <option value="ap">Access Point</option>
+                <option value="sta">Station</option>
+            </select>
+
+            <label>SSID</label>
+            <input type="text" id="ssid" placeholder="Nombre de la red">
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Contraseña">
+
+            <button onclick="sendWiFi()">
+                Enviar WiFi
+            </button>
+
+        </div>
+
+        <!-- RGB -->
+        <div class="card">
+
+            <h2>Control RGB</h2>
+
+            <label>Rojo</label>
+            <input type="number" id="red" min="0" max="255">
+
+            <label>Verde</label>
+            <input type="number" id="green" min="0" max="255">
+
+            <label>Azul</label>
+            <input type="number" id="blue" min="0" max="255">
+
+            <button onclick="sendRGB()">
+                Enviar RGB
+            </button>
+
+        </div>
+
+        <!-- TEMPERATURA -->
+        <div class="card">
+
+            <h2>Temperatura</h2>
+
+            <label>Temperatura Actual</label>
+
+            <input type="text"
+                   id="temperature"
+                   value="25 °C"
+                   readonly>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

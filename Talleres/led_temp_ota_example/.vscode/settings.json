@@ -1,0 +1,19 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\Pablito\\esp\\v5.5.3\\esp-idf",
+  "idf.pythonInstallPath": "C:\\Users\\Pablito\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-builtin.cfg"
+  ],
+  "idf.toolsPathWin": "C:\\Users\\Pablito\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6"
+  },
+  "clangd.path": "C:\\Users\\Pablito\\.espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\Pablito\\Desktop\\Universidad Nacional\\Semestres\\Semestre 8\\Materias\\Sistemas en Tiempo Real\\led_temp_ota_example\\build"
+  ],
+  "C_Cpp.errorSquiggles": "disabled"
+}
